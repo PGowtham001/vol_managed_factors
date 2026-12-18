@@ -1,0 +1,74 @@
+{
+ "F-F_Research_Data_Factors": {
+  "csv_sha256": "024e422fb393d72706ccc075dc0ddd6715f01d3a012de40c340999bc974bba3b",
+  "vintage": "202610 CRSP"
+ },
+ "F-F_Research_Data_Factors_daily": {
+  "csv_sha256": "42badde61799185879b018429aec3f3d92a799641beeaa78c46197c66287c686",
+  "vintage": "202610 CRSP"
+ },
+ "F-F_Momentum_Factor": {
+  "csv_sha256": "54c757ebb88096ef096b42fa5c63b7ad067ad4d83a6c352eca524d77e17a462e",
+  "vintage": "202610 CRSP"
+ },
+ "F-F_Momentum_Factor_daily": {
+  "csv_sha256": "e72ca727a79e25cd695dcb30dccd83ac6ca198b915d95f084cde4832291f30d8",
+  "vintage": "202610 CRSP"
+ },
+ "F-F_Research_Data_5_Factors_2x3": {
+  "csv_sha256": "109bbd3c0099c56dfc98869a27ac12f728094b0ca0a1fc236865311604c169d4",
+  "vintage": "202610 CRSP"
+ },
+ "F-F_Research_Data_5_Factors_2x3_daily": {
+  "csv_sha256": "cd48bc9a162c725b0a72c007e65f819a3ac7771fabc3771e41cdde60e241d972",
+  "vintage": "202610 CRSP"
+ },
+ "Europe_5_Factors": {
+  "csv_sha256": "7100ec67cbabe1eccbdf2cff5429f75d1eddcf59b7cba7ccc8f7c029b84e0d4f",
+  "vintage": "202610 Bloomberg"
+ },
+ "Europe_5_Factors_Daily": {
+  "csv_sha256": "bf7ee1d6bf1bae762ccf0d17ff05f2193f28970f994ea1df34a692869393655c",
+  "vintage": "202610 Bloomberg"
+ },
+ "Europe_Mom_Factor": {
+  "csv_sha256": "5f48eb6ffc7e8b7dfd795dee0d1b9baf2a5bc7b28acbd2d7e8616a7d5afd9d9e",
+  "vintage": "202610 Bloomberg"
+ },
+ "Europe_Mom_Factor_Daily": {
+  "csv_sha256": "70a4f8d78aff0031e2602d16ea0393c586154324221bef5d9dab663b57f2a656",
+  "vintage": "202610 Bloomberg"
+ },
+ "Japan_5_Factors": {
+  "csv_sha256": "26a96b2b3610ee72282c76ced4bfa53fdc038e2cfbaf172477963f6f205b806b",
+  "vintage": "202610 Bloomberg"
+ },
+ "Japan_5_Factors_Daily": {
+  "csv_sha256": "03902d01aec816ad49d4b5d74e56cc8df6a2696a8fea4f029d8bdcc8f7bc7654",
+  "vintage": "202610 Bloomberg"
+ },
+ "Japan_Mom_Factor": {
+  "csv_sha256": "331ede16c3f66817afbb31f163733743df3c363946a1faf7341e1c260e333be3",
+  "vintage": "202610 Bloomberg"
+ },
+ "Japan_Mom_Factor_Daily": {
+  "csv_sha256": "e26ac9bd8cee9ea33464afcbd131f778dab609131d260efd71d1a603baa7b1de",
+  "vintage": "202610 Bloomberg"
+ },
+ "Asia_Pacific_ex_Japan_5_Factors": {
+  "csv_sha256": "49ebf63937af9262eeefc229c1548b17520cf4a065c7c4c261068ed092a4d60a",
+  "vintage": "202610 Bloomberg"
+ },
+ "Asia_Pacific_ex_Japan_5_Factors_Daily": {
+  "csv_sha256": "6a2a80802475591860d68b4ef0b46e3b91d8ccbe05115d4d5825791373dbc91e",
+  "vintage": "202610 Bloomberg"
+ },
+ "Asia_Pacific_ex_Japan_Mom_Factor": {
+  "csv_sha256": "2cfb3b7b5c680ba2890b2e8e3a777198ec4596027df63a71a25dd4e10c6d2e47",
+  "vintage": "202610 Bloomberg"
+ },
+ "Asia_Pacific_ex_Japan_Mom_Factor_Daily": {
+  "csv_sha256": "a59f8e1c99972fc5316f1791017d9139bcf743fc631b8f9778fc83be6e1cce8f",
+  "vintage": "202610 Bloomberg"
+ }
+}
