@@ -71,3 +71,47 @@ sensitivity, and the regions from 2016 on.
 **Known limits.** I have read the later literature, so my expectations are not blind. The paper also
 tested country market indexes, so the regional *market* factors are not fully new. Costs cover
 only changes in the volatility weight, not the trading inside each factor.
+
+## 4. Out-of-sample results
+
+Run once with the settings in entry 3. Full table: `results/out_of_sample_tests.csv`.
+
+| sample | factors | returns | improvement | 95% interval | verdict |
+|---|---|---|---|---|---|
+| US 2016 on | all | before costs | -0.08 | -0.25 to 0.09 | not supported |
+| US 2016 on | all | after costs | -0.18 | -0.35 to -0.02 | contradicted |
+| US 2016 on | momentum | before costs | 0.10 | -0.29 to 0.46 | not supported |
+| US 2016 on | momentum | after costs | -0.01 | -0.41 to 0.37 | not supported |
+| Regions | all | before costs | 0.11 | 0.02 to 0.19 | supported |
+| Regions | all | after costs | 0.00 | -0.10 to 0.08 | not supported |
+| Regions | momentum | before costs | 0.51 | 0.22 to 0.81 | supported |
+| Regions | momentum | after costs | 0.40 | 0.11 to 0.70 | supported |
+
+**Against my expectations (entry 1).** The average across factors is weak after costs, as expected. Momentum
+holds up in the regions, as expected, but not in the US after 2015, which I did not expect. The US
+momentum interval is wide enough to include the gain seen before 2015, so this does not show that it has gone.
+
+**Per factor.** After a Holm correction across the 18 regional factors, only European momentum has a
+significant alpha after costs (6.4% a year, t 5.6). Asia Pacific momentum is similar in size (6.2%)
+but noisier (t 2.4, adjusted p 0.27).
+
+**Drawdowns** are smaller for most managed factors, but the managed versions also hold less on
+average, so this is not a like-for-like gain.
+
+## 5. After the fact
+
+These checks were chosen after seeing entry 4 (`results/after_the_fact.csv`). They describe; they do not test.
+
+- **It is fading or it was lucky.** In the regions, the after-cost change for all factors is +0.07 to 2015 and
+  -0.13 since. For momentum it is +0.56 and then +0.12. I cannot tell decay from chance with this much data.
+- **Without momentum there is little left.** The other 15 regional factors improve by 0.08 before costs up
+  to 2015 and lose 0.06 since. Both intervals include zero.
+- **Bootstrap block length** (3, 12 or 24 months) does not change the US or after-cost verdicts. At 24 months
+  the regional before-cost interval just touches zero (-0.004 to 0.215).
+- The headline figures were recomputed with separately written code that shares nothing with `volman/`, and matched.
+
+## 6. What I would do next
+
+Slower-moving weights, such as a longer variance window or a no-trade band, are the obvious way to keep the gain
+and lose the cost. Any such rule chosen now would be fitted to data I have already seen, so it needs
+new data: later months, or factors outside this library.

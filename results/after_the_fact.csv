@@ -1,0 +1,25 @@
+check,detail,returns,difference,lo,hi,se,months,factors
+regions by period,"all factors, to 2015-12",before costs,0.1774,0.0391,0.292,0.0655,181,18
+regions by period,"momentum, to 2015-12",before costs,0.6644,0.1959,1.0695,0.2367,181,3
+regions by period,"all except momentum, to 2015-12",before costs,0.0801,-0.0225,0.1719,0.0499,181,15
+regions by period,"all factors, from 2016-01",before costs,-0.0077,-0.0995,0.0864,0.0474,130,18
+regions by period,"momentum, from 2016-01",before costs,0.2436,-0.025,0.4935,0.1321,130,3
+regions by period,"all except momentum, from 2016-01",before costs,-0.058,-0.151,0.0413,0.0487,130,15
+bootstrap block,"us_2016_on, 3 months",before costs,-0.0754,-0.239,0.0863,0.0836,130,6
+bootstrap block,"regions_full, 3 months",before costs,0.1057,0.0223,0.1891,0.0426,311,18
+bootstrap block,"us_2016_on, 12 months",before costs,-0.0754,-0.2608,0.0942,0.0919,130,6
+bootstrap block,"regions_full, 12 months",before costs,0.1057,0.0082,0.2031,0.0504,311,18
+bootstrap block,"us_2016_on, 24 months",before costs,-0.0754,-0.2731,0.0954,0.096,130,6
+bootstrap block,"regions_full, 24 months",before costs,0.1057,-0.0039,0.215,0.057,311,18
+regions by period,"all factors, to 2015-12",after costs,0.0704,-0.0695,0.1856,0.0662,181,18
+regions by period,"momentum, to 2015-12",after costs,0.5614,0.0854,0.9752,0.2397,181,3
+regions by period,"all except momentum, to 2015-12",after costs,-0.0278,-0.1311,0.0631,0.0495,181,15
+regions by period,"all factors, from 2016-01",after costs,-0.1274,-0.2206,-0.0345,0.0477,130,18
+regions by period,"momentum, from 2016-01",after costs,0.1236,-0.1432,0.3695,0.1304,130,3
+regions by period,"all except momentum, from 2016-01",after costs,-0.1776,-0.2733,-0.0806,0.0489,130,15
+bootstrap block,"us_2016_on, 3 months",after costs,-0.1799,-0.3438,-0.0211,0.0834,130,6
+bootstrap block,"regions_full, 3 months",after costs,-0.0048,-0.0897,0.079,0.0431,311,18
+bootstrap block,"us_2016_on, 12 months",after costs,-0.1799,-0.3622,-0.0125,0.0901,130,6
+bootstrap block,"regions_full, 12 months",after costs,-0.0048,-0.1043,0.0932,0.0508,311,18
+bootstrap block,"us_2016_on, 24 months",after costs,-0.1799,-0.3728,-0.0119,0.0939,130,6
+bootstrap block,"regions_full, 24 months",after costs,-0.0048,-0.1166,0.1042,0.0575,311,18

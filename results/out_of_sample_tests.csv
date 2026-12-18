@@ -1,0 +1,13 @@
+sample,start,end,test,returns,difference,lo,hi,se,months,factors,verdict
+us_2016_on,2016-01,2026-10,all factors,before costs,-0.0754,-0.2466,0.0864,0.0856,130,6,not supported
+us_2016_on,2016-01,2026-10,all factors,after costs,-0.1799,-0.3501,-0.0197,0.0846,130,6,contradicted
+us_2016_on,2016-01,2026-10,momentum only,before costs,0.0982,-0.2878,0.4642,0.1925,130,1,not supported
+us_2016_on,2016-01,2026-10,momentum only,after costs,-0.0134,-0.4107,0.3672,0.1982,130,1,not supported
+regions_full,2000-12,2026-10,all factors,before costs,0.1057,0.0163,0.1931,0.0455,311,18,supported
+regions_full,2000-12,2026-10,all factors,after costs,-0.0048,-0.0957,0.0836,0.0461,311,18,not supported
+regions_full,2000-12,2026-10,momentum only,before costs,0.5111,0.2188,0.8062,0.1543,311,3,supported
+regions_full,2000-12,2026-10,momentum only,after costs,0.4046,0.107,0.7022,0.1561,311,3,supported
+regions_2016_on,2016-01,2026-10,all factors,before costs,-0.0077,-0.0995,0.0864,0.0474,130,18,not supported
+regions_2016_on,2016-01,2026-10,all factors,after costs,-0.1274,-0.2206,-0.0345,0.0477,130,18,contradicted
+regions_2016_on,2016-01,2026-10,momentum only,before costs,0.2436,-0.025,0.4935,0.1321,130,3,not supported
+regions_2016_on,2016-01,2026-10,momentum only,after costs,0.1235,-0.1432,0.3695,0.1304,130,3,not supported
